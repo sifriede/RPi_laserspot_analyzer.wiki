@@ -67,4 +67,3 @@ PiCamera: Joy-It Raspberry Pi Weitwinkel Kamera
 
 ## Screenshot
 ![](https://github.com/sifriede/RPi_laserspot_analyzer/blob/master/what_it_should_look_like.png)
-![](https://github.com/sifriede/RPi_laserspot_analyzer/blob/master/what_it_should_look_like.png)
