@@ -46,6 +46,8 @@ PiCamera: Joy-It Raspberry Pi Weitwinkel Kamera
 
 `python3.6 configure`
 
+`make -j4`
+
 ### pyqt5:
 `cd ~/Downloads`
 
