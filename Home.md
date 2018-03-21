@@ -13,63 +13,53 @@ PiCamera: Joy-It Raspberry Pi Weitwinkel Kamera
 `sudo apt-get install qt5-default`
 
 ### Python3.6:
-`cd ~/Downloads`
-
-`wget https://www.python.org/ftp/python/3.6.4/Python-3.6.4.tgz`
-
-`tar xzvf Python-3.6.4.tgz`
-
-`cd Python-3.6.4`
-
-`./configure`
-
-`make -j4`
-
-`sudo make install`
-
+```
+cd ~/Downloads
+wget https://www.python.org/ftp/python/3.6.4/Python-3.6.4.tgz
+tar xzvf Python-3.6.4.tgz
+cd Python-3.6.4
+./configure
+make -j4
+sudo make install
+```
 ### pip:
-`cd ~/Downloads`
-
-`wget https://bootstrap.pypa.io/get-pip.py`
-
-`sudo python3.6 get-pip.py`
-
+```
+cd ~/Downloads
+wget https://bootstrap.pypa.io/get-pip.py
+sudo python3.6 get-pip.py
+```
 
 ### SIP:
-`cd ~/Downloads`
-
-`wget https://sourceforge.net/projects/pyqt/files/sip/sip-4.19.8/sip-4.19.8.tar.gz`
-
-`tar xzvf sip-4.19.8.tar.gz`
-
-`cd sip-4.19.8`
-
-`python3.6 configure`
-
-`make -j4`
-
-`sudo make install`
+```
+cd ~/Downloads
+wget https://sourceforge.net/projects/pyqt/files/sip/sip-4.19.8/sip-4.19.8.tar.gz
+tar xzvf sip-4.19.8.tar.gz
+cd sip-4.19.8
+python3.6 configure
+make -j4
+sudo make install
+```
 
 ### pyqt5:
-`cd ~/Downloads`
-
-`wget https://sourceforge.net/projects/pyqt/files/PyQt5/PyQt-5.10.1/PyQt5_gpl-5.10.1.tar.gz`
-
-`tar xzvf PyQt5_gpl-5.10.1.tar.gz`
-
-`cd PyQt5_gpl-5.10.1`
-
-`python3.6 configure.py`
-
-`make -j4`
-
-`sudo make install`
+```
+cd ~/Downloads
+wget https://sourceforge.net/projects/pyqt/files/PyQt5/PyQt-5.10.1/PyQt5_gpl-5.10.1.tar.gz
+tar xzvf PyQt5_gpl-5.10.1.tar.gz
+cd PyQt5_gpl-5.10.1
+python3.6 configure.py
+make -j4
+sudo make install
+```
 
 ### scipy:
-`sudo pip3.6 install numpy matplotlib scipy` 
+```
+sudo pip3.6 install numpy matplotlib scipy
+```
 
 ### pillow:
-`sudo pip3.6 install pillow`
+```
+sudo pip3.6 install pillow
+```
 
 
 ## Screenshot
