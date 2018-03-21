@@ -51,16 +51,10 @@ make -j4
 sudo make install
 ```
 
-### scipy:
+### numpy, matplotlib, scipy and pillow:
 ```
-sudo pip3.6 install numpy matplotlib scipy
+sudo pip3.6 install numpy matplotlib scipy pillow
 ```
-
-### pillow:
-```
-sudo pip3.6 install pillow
-```
-
 
 ## Screenshot
 ![](https://github.com/sifriede/RPi_laserspot_analyzer/blob/master/what_it_should_look_like.png)
