@@ -53,7 +53,7 @@ sudo make install
 
 ### numpy, matplotlib, scipy and pillow:
 ```
-sudo pip3.6 install numpy matplotlib scipy pillow
+sudo pip3.6 install numpy matplotlib scipy pillow picamera
 ```
 
 ## Screenshot
